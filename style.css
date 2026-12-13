@@ -1,0 +1,93 @@
+/* Page de présentation de Tessera (GitHub Pages). Couleurs et police du thème des interfaces (décision 0017). */
+
+@font-face { font-family: "Alegreya Sans"; src: url(fonts/alegreyasans-medium.ttf) format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url(fonts/alegreyasans-extrabold.ttf) format("truetype"); font-weight: 800; font-display: swap; }
+
+:root {
+  --fond: #23262e;
+  --texte: #F4EEDD;
+  --doux: #CDD1DC;
+  --discret: #A6ACBD;
+  --pale: #7D8395;
+  --encre: #101218;
+  --trait: #6C7286;
+  --or: #E9C873;
+  --or-fonce: #B08A34;
+  --carte: #2B2E38;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+/* Ardoise dans la brume : un dégradé discret, et le grain du papier à peine visible, fixe derrière la page. */
+html {
+  min-height: 100%;
+  background: var(--fond) radial-gradient(ellipse 90rem 50rem at 50% -10rem, #333744 0%, var(--fond) 60%, #1b1d24 100%) no-repeat fixed;
+}
+body {
+  margin: 0; color: var(--texte); overflow-x: hidden;
+  font: 500 1.125rem/1.55 "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: url(images/wash.png) repeat; background-size: 256px 256px;
+  image-rendering: pixelated; opacity: .07;
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--or); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #FFF1C6; }
+
+.page {
+  max-width: 52rem; margin: 0 auto;
+  padding-block: 2.5rem 3rem;
+  padding-left: max(1.25rem, env(safe-area-inset-left, 0px));
+  padding-right: max(1.25rem, env(safe-area-inset-right, 0px));
+}
+
+.langue { text-align: right; margin: 0 0 1rem; font-size: 1rem; }
+
+/* En-tête */
+.entete { text-align: center; margin-bottom: 3rem; }
+.entete img { width: 11rem; image-rendering: auto; filter: drop-shadow(0 6px 10px #0009); }
+.entete h1 { font-size: clamp(2.6rem, 8vw, 3.6rem); font-weight: 800; margin: .6rem 0 .2rem; line-height: 1.1; text-shadow: 0 3px 0 #000a; }
+.entete .accroche { color: var(--doux); font-size: 1.25rem; margin: 0 auto; max-width: 36rem; text-wrap: balance; }
+.etat {
+  display: inline-block; margin-top: 1rem; padding: .15rem .7rem;
+  border: 2px solid var(--or); color: var(--or); font-weight: 800; font-size: .95rem; letter-spacing: .02em;
+}
+
+/* Rubriques : le nom en or, souligné d'un coup de pinceau. */
+section { margin: 0 0 2.75rem; }
+h2 {
+  display: inline-block; position: relative; margin: 0 0 1rem;
+  font-size: 1.6rem; font-weight: 800; padding-bottom: .55rem;
+}
+h2::after {
+  content: ""; position: absolute; left: -.2rem; right: -1.4rem; bottom: 0; height: 8px; background: var(--or);
+  -webkit-mask: url(images/underline.png) center / 100% 100% no-repeat;
+  mask: url(images/underline.png) center / 100% 100% no-repeat;
+}
+p { margin: 0 0 1rem; max-width: 65ch; text-wrap: pretty; }
+
+.capture {
+  margin: 1.5rem 0 1.75rem; border: 3px solid var(--encre); box-shadow: 0 0 0 1px var(--trait), 0 14px 30px #000a;
+  display: block; width: 100%; height: auto; image-rendering: auto;
+}
+.legende { color: var(--discret); font-size: .95rem; margin-top: -1.1rem; }
+
+ul.points { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+ul.points li { position: relative; padding-left: 1.6rem; max-width: 65ch; }
+ul.points li::before {
+  content: ""; position: absolute; left: .15rem; top: .55rem; width: .55rem; height: .55rem;
+  background: var(--or); transform: rotate(45deg); box-shadow: 0 0 0 2px var(--encre);
+}
+ul.points b { color: var(--texte); }
+ul.points li { color: var(--doux); }
+
+code { font-family: Consolas, ui-monospace, monospace; font-size: .92em; background: #12141a; padding: .05rem .35rem; border: 1px solid #6C728666; }
+
+footer {
+  border-top: 1px solid #6C728666; padding-top: 1.5rem; margin-top: 3rem;
+  color: var(--pale); font-size: .95rem;
+}
+footer p { max-width: none; }

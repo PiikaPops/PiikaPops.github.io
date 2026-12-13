@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tessera</title>
+<meta name="description" content="Tessera is a community Cobblemon server network for Minecraft: Java Edition, and the Tessera Launcher that installs and runs it.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="alternate" hreflang="fr" href="fr/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <p class="langue"><a href="fr/" hreflang="fr" lang="fr">Français</a></p>
+
+  <header class="entete">
+    <img src="images/logo.png" width="384" height="384" alt="Tessera logo">
+    <h1>Tessera</h1>
+    <p class="accroche">A community Cobblemon server network for Minecraft: Java Edition.</p>
+    <span class="etat">In development</span>
+  </header>
+
+  <section>
+    <h2>The network</h2>
+    <p>Tessera is a network of Minecraft: Java Edition servers built around the Cobblemon mod, on Fabric for Minecraft 1.21.1: a shared world, resource worlds, arenas with player champions, and our own content. It is being built by a small team and is not open to the public yet.</p>
+  </section>
+
+  <section>
+    <h2>The Tessera Launcher</h2>
+    <p>A Windows launcher for our players. It installs and updates everything the network needs, so joining is a single click.</p>
+    <img class="capture" src="images/lanceur.png" width="2080" height="1360" alt="The Tessera Launcher: channel choice, current version of the modpack and the Play button">
+    <p class="legende">The launcher (its interface is in French).</p>
+    <ul class="points">
+      <li><b>Sign in with your Microsoft account.</b> The sign-in page is Microsoft's own, opened in a launcher window: the launcher never sees your password. It then checks that your account owns Minecraft: Java Edition.</li>
+      <li><b>Installs the game from official sources:</b> Minecraft 1.21.1 and Java 21 from Mojang, Fabric from FabricMC, then the Tessera modpack. Third-party mods are downloaded directly from Modrinth.</li>
+      <li><b>Checks every file.</b> Each file is compared with a signed list of checksums (SHA-512) before it is used. The launcher updates itself the same way.</li>
+      <li><b>Updates when you press Play:</b> only the files that changed are downloaded.</li>
+      <li><b>Two channels:</b> Release for every player, Dev for the team.</li>
+      <li><b>Your own mods and settings:</b> add mods from Modrinth or from a file, and choose memory and Java options.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Your account and your data</h2>
+    <ul class="points">
+      <li><b>Your sign-in stays on your computer.</b> The Microsoft and Minecraft tokens are stored only on your computer, encrypted by Windows for your user account. They are never sent to Tessera servers.</li>
+      <li><b>Team access uses Mojang's own check.</b> To open the team-only channel, the launcher proves who you are the same way a Minecraft server does: our download server asks Mojang's session server whether your account joined a one-time challenge. It learns your Minecraft username and UUID, nothing else.</li>
+      <li><b>No tracking.</b> No analytics, no advertising. The launcher's log file stays on your computer.</li>
+      <li><b>Leave at any time.</b> Sign out from the launcher; deleting the <code>%APPDATA%\Tessera</code> folder removes everything it stored.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Contact: <a href="https://github.com/PiikaPops">github.com/PiikaPops</a></p>
+    <p>Tessera is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft. Cobblemon is a fan-made mod by its own authors; Tessera is not affiliated with it, nor with Nintendo, Game Freak, Creatures Inc. or The Pokémon Company.</p>
+    <p>Font: Alegreya Sans, under the <a href="fonts/alegreyasans-ofl.txt">SIL Open Font License</a> (<a href="fonts/alegreyasans-modifications.txt">changes</a>).</p>
+  </footer>
+</div>
+</body>
+</html>

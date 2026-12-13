@@ -1,0 +1,11 @@
+Alegreya Sans : fichiers modifiés par Tessera (alegreyasans-medium.ttf, alegreyasans-extrabold.ttf).
+Seule la table des caractères (cmap) change : chaque chiffre y désigne son dessin « aligné », celui de
+l'option OpenType « lnum » de la police, que Minecraft ne sait pas demander. Aucun contour n'est touché.
+Fichiers d'origine : https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/alegreyasans/
+Licence (SIL Open Font 1.1) et auteurs : alegreyasans-ofl.txt, à côté de ce fichier.
+
+Alegreya Sans: font files modified by Tessera (alegreyasans-medium.ttf, alegreyasans-extrabold.ttf).
+Only the character map (cmap) differs: each digit points to its lining figure, the one behind the font's
+own OpenType "lnum" feature, which Minecraft cannot request. No outline was changed.
+Original files: https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/alegreyasans/
+License (SIL Open Font 1.1) and authors: alegreyasans-ofl.txt, next to this file.
